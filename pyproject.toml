@@ -1,0 +1,9 @@
+[project]
+name = 'rpclat-probe'
+version = '0.1.0'
+description = 'JSON-RPC latency and block freshness probe with SQLite storage.'
+requires-python = '>=3.11'
+authors = [{ name = 'Moritz Hofmann' }]
+
+[project.scripts]
+rpclat = 'rpclat.probe:main'
